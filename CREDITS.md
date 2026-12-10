@@ -4,7 +4,7 @@ All photographs on this site are either the company's own or are used under a li
 
 ## Own photographs and artwork
 
-Images are stored in `assets/` as base64 text files (`.b64`) and loaded into the page by a few lines of script in `index.html`, so the repository holds no binary files and the page renders without them.
+Images are stored in `assets/` as base64 text files (`.b64`) and loaded into the page by a few lines of script in `index.html`, so the repository holds no binary files.
 
 | Image | Description | Source |
 | --- | --- | --- |
