@@ -343,6 +343,7 @@ html.lang-en h2 { letter-spacing: -0.6px; line-height: 1.2; }
 }
 
 /* ---------- generic two-column block ---------- */
+.cols.single { grid-template-columns: minmax(0, 1fr); max-width: 620px; }
 .cols {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -979,4 +980,48 @@ html.lang-en .product-body h3 { letter-spacing: -0.3px; }
   .band-photo img { aspect-ratio: 4 / 3; }
   .brand-mark { width: 34px; height: 34px; }
   .footer-mark { width: 32px; height: 32px; }
+}
+
+/* crops showcase */
+.crops {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 10px;
+}
+.crop {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 26px 24px 28px;
+}
+.crop h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.crop p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+@media (max-width: 860px) {
+  .crops { grid-template-columns: 1fr; gap: 14px; }
+  .crop { padding: 20px 18px 22px; }
+}
+
+.crop-area {
+  display: block;
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+.crop-area small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ink-soft);
+  margin-inline-start: 4px;
 }
